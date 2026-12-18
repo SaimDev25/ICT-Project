@@ -1,0 +1,553 @@
+*{
+    transition: all 0.3s;
+}
+
+body{
+    margin: 0;
+    background-color: #f3f3f1;
+    overflow-x: hidden;
+}
+
+.header{
+    margin-top: 20px;
+    margin-inline: auto;
+    width: 100% !important;
+    max-width: 1450px !important;
+    box-sizing: border-box !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-inner{
+    top: 15px;
+    position: fixed;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    width: 75%;
+    background-color: #ffffffd5;
+    border: 1px solid #16161625;
+    border-radius: 15px;
+    box-shadow: 0 1px 2px #1212140d, 0 12px 32px -16px #12121424;
+    backdrop-filter: blur(10px);
+}
+
+.header-inner .links{
+    margin-left: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    width: 50%;
+    gap: 30px;
+}
+
+.header-inner .right{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: right;
+    width: 50%;
+}
+
+.nav-item{
+    margin-bottom: -3px;
+    font-family: "Google Sans", sans-serif;
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+    font-weight: 450;
+    padding-bottom: 3px;
+    border-bottom: 2px solid #ffffff00;
+}
+
+.nav-item:hover{
+    border-bottom: 2px solid #000;
+}
+
+.focus{
+    border-bottom: 2px solid #000;
+}
+
+.section{
+    margin-inline: auto;
+    width: 100% !important;
+    max-width: 1450px !important;
+    box-sizing: border-box !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+    gap: 20px;
+    padding: 60px 10px 60px 10px;
+}
+
+.hero{
+    text-align: center;
+    color: #A4A4A7;
+    min-height: 100vh;
+    padding-top: 120px;
+}
+
+.tools{
+    text-align: left;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tools-inner{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+    background-color: #E9E9E5;
+    border-radius: 15px;
+    gap: 10px;
+}
+
+.tools-inner .card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #a4a4a75d;
+    border-radius: 15px;
+    width: 13%;
+    transition: all 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-1.5px);
+    border: 1px solid #000000b9;
+}
+
+.card:hover img{
+    transform: scale(1.1);
+}
+
+.card h3{
+    font-size: 18px;
+    color: #000;
+    font-family: "Google Sans", sans-serif;
+    font-weight: 600;
+    margin: 0 !important;
+}
+
+.card p{
+    font-size: 16px;
+    margin: 0 !important;
+}
+
+.card img{
+    width: 20%;
+    margin-bottom: 20px;
+}
+
+/* Process Section */
+.process{
+    text-align: left;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+}
+
+.steps{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: left;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.step{
+    margin: 0px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 23%;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.step h1{
+    font-size: 120px;
+    margin-left: -10px;
+}
+
+.step h3{
+    font-size: 22px;
+    color: #000;
+    font-family: "Google Sans", sans-serif;
+    font-weight: 500;
+    margin: 0 !important;
+}
+
+.step p{
+    font-size: 16px;
+    margin: 0 !important;
+}
+
+.about{
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    gap: 60px;
+}
+
+.img-container{
+    height: 650px;
+    background-image: url(about.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 5px solid #fff;
+    border-radius: 15px;
+    width: 45%;
+}
+
+.text-container{
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 55%;
+    gap: 20px;
+}
+
+.text-container h3, ul, li{
+    margin: 0;
+}
+.text-container li{
+    font-family: "Google Sans", sans-serif;
+    margin-left: -20px;
+    padding: 10px 0px 10px 0px;
+    font-size: 18px;
+}
+
+.text-container li::marker{
+    color: #ff5a36;
+}
+
+.pricing{
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+}
+
+.price-cards{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+    justify-content: left;
+    flex-wrap: wrap;
+}
+
+.price-card{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 25px;
+    width: 28%;
+    gap: 20px;
+    border: 1px solid #fff;
+    box-shadow: rgba(18, 18, 20, 0.05) 0px 1px 2px 0px, rgba(18, 18, 20, 0.14) 0px 12px 32px -16pxx;
+}
+
+.price-card h3{
+    font-size: 24px;
+    color: #000;
+    font-family: "Google Sans", sans-serif;
+    font-weight: 500;
+    margin: 0 !important;
+}
+
+.price-card h4{
+    font-size: 16px;
+    color: #000;
+    font-family: "Google Sans", sans-serif;
+    font-weight: 500;
+    margin: 0 !important;
+
+}
+
+.price-card li{
+    font-family: "Google Sans", sans-serif;
+    margin-left: -20px;
+    padding: 8px 0px 8px 0px;
+    font-size: 18px;
+}
+
+.price-card li::marker{
+    color: #ff5a36;
+}
+
+.price-card button{
+    width: 100%;
+}
+
+.price-card:hover{
+    transform: translateY(-4px);
+    border-color: #161616;
+}
+
+.selected{
+    color: #fff;
+    background-color: #161616;
+    border: solid 1px #161616;
+}
+
+.selected .btn-primary:hover{
+    background-color: #fff;
+    color: #161616;
+}
+
+.selected:hover{
+    transform: translateY(-4px);
+    border-color: #fff;
+}
+
+.services{
+    text-align: left;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+}
+
+.services-inner{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+    background-color: #E9E9E5;
+    border-radius: 15px;
+    gap: 13px;
+}
+
+.services-inner .card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #a4a4a75d;
+    border-radius: 15px;
+    width: 29.5%;
+    transition: all 0.3s;
+    gap: 10px;
+}
+
+.services-inner .card img{
+    width: 10%;
+    margin-bottom: 10px;
+}
+
+.services-inner .card:hover{
+    transform: translateY(-1.5px);
+    border: 1px solid #ff5a36;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-primary{
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    font-family: "Google Sans", sans-serif;
+    padding: 15px 15px 15px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff5a36;
+}
+
+.btn-secondary{
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    font-family: "Google Sans", sans-serif;
+    padding: 15px 15px 15px 15px;
+    cursor: pointer;
+    border: 1px solid #00000015;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.btn-primary:hover{
+    background-color: #000;
+}
+
+.btn-secondary:hover{
+    border-color: #000;
+}
+
+
+.hero-img{
+    margin-top: 50px;
+    width: 120%;
+}
+
+.final-cta{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+    background-image: url(cta.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 70%;
+    border-radius: 20px;
+    box-shadow: inset 0px 0px 10px 0px rgba(6, 6, 18, 0.18);
+}
+
+.final-cta h3{
+    color: #1616169d;
+    text-transform: uppercase;
+    font-family: "Google Sans", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+h3{
+    margin: 0px !important;
+}
+
+.footer{
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid #E9E9E5;
+}
+
+.footer-info{
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: start;
+    gap: 20px;
+    width: 25%;
+
+}
+
+.footer-inner{
+    text-align: left;
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: start;
+    gap: 10px;
+}
+
+.footer-inner h3{
+    font-family: "Google Sans", sans-serif;
+    color: #161616;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footer-inner li{
+    width: fit-content;
+    font-family: "Google Sans", sans-serif;
+    margin-left: -35px;
+    padding: 10px 0px 3px 0px;
+    font-size: 18px;
+    border-bottom: solid 2px #ffffff00;
+}
+
+.footer-inner li:hover{
+    border-color: #161616;
+}
+
+.footer-inner li::marker{
+    content: "";
+}
+
+.footer-info input{
+    padding: 17px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.footer-info input::placeholder{
+    font-family: "Google Sans", sans-serif;
+    font-size: 16px;
+}
+
+.footer-info button{
+    width: 30%;
+}
+
+.copyright{
+    padding: 15px 10px;
+}
+
+.copyright p{
+    color: #A4A4A7;
+}
+
+h1{
+    font-family: "Google Sans", sans-serif;
+    font-size: 80px;
+    color: #161616;
+    font-weight: 500;
+    letter-spacing: -2px;
+    margin: 0;
+}
+
+h2{
+    font-family: "Google Sans", sans-serif;
+    font-size: 55px;
+    color: #161616;
+    font-weight: 500;
+    letter-spacing: -2px;
+    margin: 0;
+}
+
+p{
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    line-height: 30px;
+    color: #000000;
+    font-weight: 400;
+    margin: 0;
+}
+
+.cta{
+    font-family: "Nothing You Could Do", cursive;
+    font-size: 20px;
+    color: #cf2b06;
+}
