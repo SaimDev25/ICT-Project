@@ -21,6 +21,7 @@ body{
 }
 
 .header-inner{
+    z-index: 99;
     top: 15px;
     position: fixed;
     text-align: center;
