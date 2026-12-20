@@ -2,6 +2,48 @@
     transition: all 0.3s;
 }
 
+@keyframes header-drop {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes item-rise {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header-inner{
+    animation: header-drop 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.header-inner .left,
+.header-inner .right,
+.header-inner .links > *{
+    animation: item-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.header-inner .left{ animation-delay: 0.3s; }
+
+.header-inner .links > :nth-child(1){ animation-delay: 0.4s; }
+.header-inner .links > :nth-child(2){ animation-delay: 0.48s; }
+.header-inner .links > :nth-child(3){ animation-delay: 0.56s; }
+.header-inner .links > :nth-child(4){ animation-delay: 0.64s; }
+.header-inner .links > :nth-child(5){ animation-delay: 0.72s; }
+
+.header-inner .right{ animation-delay: 0.8s; }
+
 body{
     margin: 0;
     background-color: #f3f3f1;
