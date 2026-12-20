@@ -73,7 +73,7 @@ body{
     justify-content: center;
     gap: 20px;
     padding: 10px;
-    width: 75%;
+    width: 86%;
     background-color: #ffffffd5;
     border: 1px solid #16161625;
     border-radius: 15px;
@@ -103,9 +103,10 @@ body{
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: right;
+    justify-content: left;
     gap: 10px;
     width: 20%;
+    margin-left: 10px;
 }
 
 .left img{
@@ -676,4 +677,71 @@ p{
     font-family: "Nothing You Could Do", cursive;
     font-size: 20px;
     color: #cf2b06;
+}
+
+
+
+/* About Page CSS */
+
+.hero-inner{
+
+    align-items: flex-start;
+    justify-content: center;
+    height: 70vh;
+    padding-bottom: 0px;
+}
+
+.card-about h2{
+    color: #cf2b06;
+    font-size: 70px;
+}
+
+.card-about h3{
+    font-size: 22px;
+    font-weight: 450;
+}
+
+.card-about{
+    box-shadow: 0 1px 2px #1212140d,0 12px 32px -16px #12121424;
+}
+.we{
+    text-align: left;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+}
+
+.we-inner{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+    background-color: #E9E9E5;
+    border-radius: 15px;
+    gap: 13px;
+}
+
+.we-inner .card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #a4a4a700;
+    border-radius: 15px;
+    width: 21.2%;
+    transition: all 0.3s;
+    gap: 10px;
+}
+
+.we-inner .card:hover{
+    transform: translateY(-1.5px);
+}
+
+.we-inner .card h2{
+    color: #161616;
 }
