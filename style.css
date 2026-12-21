@@ -766,7 +766,7 @@ p{
     background-color: #fff;
     border: 1px solid #a4a4a75d;
     border-radius: 15px;
-    width: 30%;
+    width: 29.1%;
     transition: all 0.3s;
     gap: 10px;
 }
@@ -786,5 +786,11 @@ p{
     width: 100%;
     border-radius: 15px;
     margin-bottom: 10px;
-    border: 1px solid #161616;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.services-full .card:hover{
+    transform: translateY(-10px);
 }
