@@ -803,7 +803,7 @@ p{
     width: 100%;
     border-radius: 15px;
     margin-bottom: 10px;
-    background-position: center;
+    background-position: left;
     background-size: cover;
     background-repeat: no-repeat;
 }
@@ -812,6 +812,58 @@ p{
     transform: translateY(-10px);
 }
 
+.full-work{
+    align-items: start;
+    justify-content: start;
+}
+
+.full-work .inner{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: start;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 35px;
+}
+
+.full-work .inner .card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 5px;
+    width: 48%;
+}
+
+.full-work .inner .card .card-img{
+    width: 100%;
+    height: 430px;
+    border: 8px solid #fff;
+    box-shadow: 0 1px 2px #1212140d,0 12px 32px -16px #12121424;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.full-work .inner .card h3{
+    font-size: 24px;
+    font-weight: 450;
+}
+
+.full-work .inner .card .btn-primary{
+    padding: 0px;
+    color: #cf2b06;
+    background-color: #ffffff00;
+}
+
+
+.full-work .inner .card:hover{
+    border: none;
+    transform: translateY(0px);
+}
 /*Pricing Page*/
 
 .center{
