@@ -745,3 +745,46 @@ p{
 .we-inner .card h2{
     color: #161616;
 }
+
+/*Services Page*/
+
+.services-full{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.services-full .card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #a4a4a75d;
+    border-radius: 15px;
+    width: 30%;
+    transition: all 0.3s;
+    gap: 10px;
+}
+
+.services-full .card img{
+    width: 10%;
+    margin-bottom: 10px;
+}
+
+.services-full .card h3{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.services-full .card .card-img{
+    height: 300px;
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #161616;
+}
