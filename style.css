@@ -978,3 +978,49 @@ p{
     font-size: 16px;
     color: #00000080;
 }
+
+/*Meet The Team*/
+
+.process .card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #a4a4a75d;
+    border-radius: 15px;
+    width: 20%;
+    transition: all 0.3s;
+    gap: 10px;
+}
+
+.process .card-img{
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.process .card h3{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.steps{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-radius: 15px;
+    gap: 20px;
+    width: 100%;
+}
+
+/*Our Work*/
+
