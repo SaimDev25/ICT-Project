@@ -2,6 +2,11 @@
     transition: all 0.3s;
 }
 
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
 @keyframes header-drop {
     from {
         opacity: 0;
@@ -496,6 +501,16 @@ body{
     border: 1px solid #ff5a36;
 }
 
+.services-inner .card .card-img{
+    height: 300px;
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
 .buttons{
     display: flex;
     flex-direction: row;
@@ -540,6 +555,7 @@ body{
 .hero-img{
     margin-top: 50px;
     width: 120%;
+    animation: item-rise 3s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
 .final-cta{
