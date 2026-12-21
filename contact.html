@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Web Workers | Contact Us</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="header">
+    <div class="header-inner">
+        <div class="left">
+            <img src="logo.webp" alt="logo">
+            <h3>Web Workers</h3>
+        </div>
+        <div class="links">
+
+            <a href="index.html" class="nav-item">Home</a>
+            <div class="has-dropdown">
+                <a href="about.html" class="nav-item">About Us</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">Meet the Team</a>
+                    <a href="#" class="dropdown-item">Our Work</a>
+                </div>
+            </div>
+            <div class="has-dropdown">
+                <a href="services.html" class="nav-item">Services</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">Web Development</a>
+                </div>
+            </div>
+            <a href="pricing.html" class="nav-item">Pricing</a>
+            <a href="contact.html" class="nav-item focus">Contact Us</a>
+
+        </div>
+        <div class="right">
+            <a href=""><button class="btn-primary">Book a free call</button></a>
+        </div>
+    </div>
+</div>
+
+    <div class="contact section">
+
+        <div class="contact-info">
+            <h2>Tell us about your website</h2>
+            <p style="color: #00000099;">Fill in the form and we’ll reply within one working day with a few questions, or a time for a free 20-minute call.</p>
+            <p class="cta">we reply within 4 working hours</p>
+
+            <div class="info-list">
+                <div class="info-item">
+                    <h4>Email</h4>
+                    <p>webworkers@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <h4>Phone</h4>
+                    <p>(123)-4567819</p>
+                </div>
+                <div class="info-item">
+                    <h4>Studio</h4>
+                    <p>Islamabad, Pakistan</p>
+                </div>
+                <div class="info-item">
+                    <h4>Hours</h4>
+                    <p>Monday to Friday, 9 to 6 PKT</p>
+                </div>
+            </div>
+
+            <div class="contact-person">
+                <div class="avatar">S</div>
+                <div>
+                    <h3>Your first call is with Saim</h3>
+                    <p style="color: #00000099;">Founder and Dev lead</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-outer">
+            <form class="contact-form" action="/submit-form">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" name="Name" id="name" placeholder="Jane Smith">
+                    </div>
+                    <div class="form-group">
+                        <label for="work-email">Work email</label>
+                        <input type="email" name="Email" id="work-email" placeholder="jane@company.com">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="company">Company</label>
+                        <input type="text" name="Company" id="company" placeholder="Company name">
+                    </div>
+                    <div class="form-group">
+                        <label for="website">Current website (optional)</label>
+                        <input type="url" name="Website" id="website" placeholder="https://">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="need">What do you need?</label>
+                        <select name="Need" id="need">
+                            <option>A new website</option>
+                            <option>A redesign</option>
+                            <option>Brand identity</option>
+                            <option>Fixes and care</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget</label>
+                        <select name="Budget" id="budget">
+                            <option>Under $5,000</option>
+                            <option>$5,000 to $10,000</option>
+                            <option>$10,000 to $25,000</option>
+                            <option>$25,000+</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="project">Tell us about your project</label>
+                    <textarea name="Project" id="project" placeholder="Your business, your customers and what you want the site to do"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Send message</button>
+                <p class="form-note">We reply within one working day. No newsletters unless you ask.</p>
+
+            </form>
+        </div>
+
+    </div>
+
+    <div class="footer section">
+        <div class="footer-info">
+            <p>A small studio that designs and builds fast and secure websites for growing businesses.</p>
+            <form action="/submit-form">
+                <input type="email" name="Email" id="email" placeholder="Email">
+                <a href="#"><button class="btn-primary">Send</button></a>
+            </form>
+        </div>
+        
+        <div class="footer-inner">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact US</li>
+            </ul>
+        </div>
+        <div class="footer-inner">
+            <h3>Services</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>Web Designing</li>
+                <li>Content Writing</li>
+                <li>SEO</li>
+            </ul>
+        </div>
+        <div class="footer-inner">
+            <h3>Contact</h3>
+            <ul>
+                <li>Islamabad, Pakistan</li>
+                <li>(123)-4567819</li>
+                <li>web@gmail,com</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section copyright">
+        <p>Copyright &copy; ICT Lab Project 2026</p>
+    </div>
+
+</body>
+</html>
