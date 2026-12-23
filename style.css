@@ -341,7 +341,7 @@ body{
 
 .img-container{
     height: 650px;
-    background-image: url(about.webp);
+    background-image: url(images/about.webp);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
